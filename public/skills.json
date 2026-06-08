@@ -648,5 +648,23 @@
       "refactoring-ui",
       "visual-systems"
     ]
+  },
+  {
+    "name": "GTM Skills",
+    "packageName": "gtm-skills",
+    "description": "189 production go-to-market skills for AI agents covering sales, marketing, outbound, prospecting, enrichment, PLG, analytics, automation, customer success, RevOps, founder-led GTM, and tool operations.",
+    "githubRepoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "tags": [
+      "sales",
+      "marketing",
+      "gtm",
+      "revops",
+      "outbound",
+      "prospecting",
+      "enrichment",
+      "automation",
+      "analytics",
+      "saas"
+    ]
   }
 ]
